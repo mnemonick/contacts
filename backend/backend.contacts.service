@@ -6,7 +6,7 @@ After=network.target
 WantedBy=multi-user.target
 
 [Service]
-ExecStart=/usr/local/bin/bun /root/contacts/backend/backend.ts
-WorkingDirectory=/root/contacts
-StandardOutput=append:/root/contacts/backend.log
-StandardError=append:/root/contacts/backend.log
+ExecStart=/usr/local/bin/bun /home/ubuntu/contacts/backend/backend.ts
+WorkingDirectory=/home/ubuntu/contacts
+StandardOutput=append:/home/ubuntu/contacts/backend.log
+StandardError=append:/home/ubuntu/contacts/backend.log
